@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+qq_history.png
+screen_now.png
+*.log
+.DS_Store
